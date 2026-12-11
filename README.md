@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.png" alt="AutoGG" width="100%"></p>
+
 # AutoGG — Fabric 1.21.11
 
 [![Release](https://img.shields.io/github/v/release/Zimberkik/Auto-GG-mod?label=download&color=2ea44f)](https://github.com/Zimberkik/Auto-GG-mod/releases/latest)
