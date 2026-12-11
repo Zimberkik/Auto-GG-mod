@@ -4,6 +4,9 @@
 
 [![Release](https://img.shields.io/github/v/release/Zimberkik/Auto-GG-mod?label=download&color=2ea44f)](https://github.com/Zimberkik/Auto-GG-mod/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11-62B47A?style=flat-square&logo=minecraft&logoColor=white)
+![Fabric](https://img.shields.io/badge/Fabric-0.16%2B-DBB69C?style=flat-square)
+![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
 Writes **gg** in chat when a match ends. Client-side Fabric mod, no server install needed.
 
